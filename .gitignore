@@ -1,0 +1,4 @@
+code/node_modules/
+code/dist/
+code/workshop-events.db
+npm-debug.log*
